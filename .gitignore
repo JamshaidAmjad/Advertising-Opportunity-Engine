@@ -1,0 +1,21 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Project specifics
+Data/
+output/
+project_submission.zip
+proposal.txt
+spec.txt
+
+# Mac
+.DS_Store

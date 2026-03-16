@@ -1,0 +1,23 @@
+[project]
+name = "advertising-opportunity-engine"
+version = "0.1.0"
+description = "CTR prediction and opportunity scoring pipeline for online advertising performance data."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
